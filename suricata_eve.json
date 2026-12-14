@@ -1,0 +1,8 @@
+{"timestamp":"2024-05-01T10:00:01","src_ip":"185.220.101.5","event_type":"dns","dns_query":"malware-c2.example.com"}
+{"timestamp":"2024-05-01T10:00:02","src_ip":"185.220.101.5","event_type":"dns","dns_query":"malware-c2.example.com"}
+{"timestamp":"2024-05-01T10:00:03","src_ip":"185.220.101.5","event_type":"dns","dns_query":"exfil.example.com"}
+{"timestamp":"2024-05-01T10:00:04","src_ip":"185.220.101.5","event_type":"dns","dns_query":"exfil.example.com"}
+{"timestamp":"2024-05-01T10:00:05","src_ip":"185.220.101.5","event_type":"dns","dns_query":"exfil.example.com"}
+{"timestamp":"2024-05-01T10:01:10","src_ip":"8.8.8.8","event_type":"dns","dns_query":"google.com"}
+{"timestamp":"2024-05-01T10:02:00","src_ip":"45.155.205.233","event_type":"alert","alert_signature":"ET SCAN SSH Scan","alert_severity":2}
+{"timestamp":"2024-05-01T10:02:05","src_ip":"45.155.205.233","event_type":"alert","alert_signature":"ET SCAN SSH Scan","alert_severity":1}

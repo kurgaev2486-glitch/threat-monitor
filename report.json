@@ -1,0 +1,66 @@
+{
+  "summary": {
+    "dns_threats": 1,
+    "alerted_ips": 1,
+    "critical_vulns": 5,
+    "actions": 3
+  },
+  "dns_threats": [
+    {
+      "src_ip": "185.220.101.5",
+      "dns_queries": 5
+    }
+  ],
+  "alert_threats": [
+    {
+      "src_ip": "45.155.205.233",
+      "alert_count": 2,
+      "signatures": "ET SCAN SSH Scan",
+      "min_severity": 1
+    }
+  ],
+  "critical_vulns": [
+    {
+      "id": "CVE-2021-44228",
+      "cvss": 10.0,
+      "title": "Log4Shell"
+    },
+    {
+      "id": "CVE-2022-22965",
+      "cvss": 9.8,
+      "title": "Spring4Shell"
+    },
+    {
+      "id": "CVE-2020-1472",
+      "cvss": 9.8,
+      "title": "Zerologon"
+    },
+    {
+      "id": "CVE-2019-0708",
+      "cvss": 9.8,
+      "title": "BlueKeep"
+    },
+    {
+      "id": "CVE-2021-34527",
+      "cvss": 8.8,
+      "title": "PrintNightmare"
+    }
+  ],
+  "actions": [
+    {
+      "type": "block_ip",
+      "target": "185.220.101.5",
+      "reason": "частые DNS-запросы"
+    },
+    {
+      "type": "block_ip",
+      "target": "45.155.205.233",
+      "reason": "ET SCAN SSH Scan"
+    },
+    {
+      "type": "notify",
+      "target": "admin",
+      "reason": "[NOTIFY] Найдено 5 критичных CVE. Топ: CVE-2021-44228 (CVSS 10.0)"
+    }
+  ]
+}
